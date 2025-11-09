@@ -1,0 +1,16 @@
+.box {
+  display: flex;
+  flex-direction: row;
+  border: 1px solid black;
+  justify-content: space-around;
+  background-color: beige;
+}
+
+.code{
+  display: flex;
+  flex-direction: row;
+  border: 1px solid black;
+  justify-content: start space-evenly;
+  color: blue;
+  font-size: x-small;
+}
